@@ -3,7 +3,7 @@
 * https://pds-geosciences.wustl.edu/m2020/urn-nasa-pds-mars2020_rover_places
 * https://pds-geosciences.wustl.edu/m2020/urn-nasa-pds-mars2020_rover_places/document/Mars2020_Rover_PLACES_PDS_SIS.pdf
 
-To make contextual and orbital tilesets, Landform typically uses the `best_interp` view which inherits the manually localized solutions for rover end-of-drive locations from the `best_tactical` view, and also interpolates the other rover positions from the `telemetry` view between those.  Landform does not use PLACES to make tactical tilesets.
+To make contextual and orbital tilesets, Landform typically uses the `best_interp` view, which inherits the manually localized solutions for rover end-of-drive locations from the `best_tactical` view, and also interpolates the other rover positions from the `telemetry` view between those.  Landform does not use PLACES to make tactical tilesets.
 
 ## Orbital Digital Elevation Map (DEM) GeoTIFF
 * https://astrogeology.usgs.gov/search/map/Mars/Mars2020/JEZ_hirise_soc_006_DTM_MOLAtopography_DeltaGeoid_1m_Eqc_latTs0_lon0_blend40
