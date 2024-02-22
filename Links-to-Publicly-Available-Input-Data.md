@@ -18,6 +18,9 @@ resolution: 1 sample per square meter
 resolution: 4 samples per square meter
 
 ## Hazcam
+
+Documentation: https://pds-geosciences.wustl.edu/m2020/urn-nasa-pds-mars2020_mission/document_camera/Mars2020_Camera_SIS.pdf
+
 RAS, RZS:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_hazcam_ops_calibrated
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_hazcam_ops_calibrated
@@ -37,6 +40,9 @@ In contextual tilesets Landform typically uses
 Landform can also make tactical tilesets from obj format Hazcam wedge meshes.
 
 ## Navcam
+
+Documentation: https://pds-geosciences.wustl.edu/m2020/urn-nasa-pds-mars2020_mission/document_camera/Mars2020_Camera_SIS.pdf
+
 RAS, RZS:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_navcam_ops_calibrated
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_navcam_ops_calibrated
@@ -56,6 +62,9 @@ In contextual tilesets Landform typically uses
 Landform can also make tactical tilesets from obj format Navcam wedge meshes.
 
 ## Mastcam-Z
+
+Documentation: https://pds-geosciences.wustl.edu/m2020/urn-nasa-pds-mars2020_mission/document_camera/Mars2020_Camera_SIS.pdf
+
 RAS, RZS:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_mastcamz_ops_calibrated
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_mastcamz_ops_calibrated
