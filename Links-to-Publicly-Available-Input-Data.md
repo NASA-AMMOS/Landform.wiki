@@ -11,11 +11,15 @@ To make contextual and orbital tilesets, Landform typically uses the `best_inter
 
 resolution: 1 sample per square meter
 
+Landform typically uses the orbital DEM to make contextual and orbital tilesets.  However, it's possible to build a contextual tileset without using the orbital DEM.
+
 ## Orbital Orthoimage GeoTIFF
 * https://astrogeology.usgs.gov/search/map/Mars/Mars2020/JEZ_hirise_soc_006_orthoMosaic_25cm_Eqc_latTs0_lon0_first
 * https://planetarymaps.usgs.gov/mosaic/mars2020_trn/HiRISE/JEZ_hirise_soc_007_orthoMosaic_25cm_Ortho_blend120.tif
 
 resolution: 4 samples per square meter
+
+Landform typically uses the orbital orthoimage to make contextual and orbital tilesets.  However, it's possible to build both without this product, in which case there will be no texture coloration contribution from orbital.
 
 ## Hazcam
 
@@ -25,7 +29,7 @@ RAS, RZS:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_hazcam_ops_calibrated
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_hazcam_ops_calibrated
 
-XYZ, UVW:
+XYZ, UVW, MXY:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_hazcam_ops_stereo
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_hazcam_ops_stereo
 
@@ -47,7 +51,7 @@ RAS, RZS:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_navcam_ops_calibrated
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_navcam_ops_calibrated
 
-XYZ, UVW:
+XYZ, UVW, MXY:
 * https://planetarydata.jpl.nasa.gov/img/data/mars2020/mars2020_navcam_ops_stereo
 * https://pds-imaging.jpl.nasa.gov/beta/archive-explorer?mission=mars_2020&bundle=mars2020_hazcam_ops_stereo
 
